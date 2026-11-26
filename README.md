@@ -157,6 +157,7 @@ Feel free to reach out if you want to discuss algorithms, software engineering, 
 | [0866-prime-palindrome](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/0866-prime-palindrome) |
 | [1248-count-number-of-nice-subarrays](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1512-number-of-good-pairs](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/1512-number-of-good-pairs) |
+| [3360-stone-removal-game](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3945-digit-frequency-score](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/3945-digit-frequency-score) |
@@ -421,6 +422,7 @@ Feel free to reach out if you want to discuss algorithms, software engineering, 
 | ------- |
 | [0844-backspace-string-compare](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/0844-backspace-string-compare) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3360-stone-removal-game](https://github.com/PrajwalKundar-2004/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 ## Design
 |  |
 | ------- |
